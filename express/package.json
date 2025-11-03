@@ -1,0 +1,23 @@
+{
+  "name": "express-book-api",
+  "version": "1.0.0",
+  "description": "Simple Express REST API for books (in-memory).",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["express","api","books"],
+  "author": "you",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "helmet": "^7.0.0",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
